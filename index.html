@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crypto Price Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <h1>Crypto Price Checker</h1>
+
+    <div id="controls">
+      <label for="coinInput">Enter Coin Name:</label>
+      <input type="text" id="coinInput" placeholder="e.g. bitcoin, ethereum, dogecoin">
+
+      <label for="currency">Select Currency:</label>
+      <select id="currency">
+        <option value="usd">USD</option>
+        <option value="inr">INR</option>
+      </select>
+
+      <button id="fetchBtn">Search Price</button>
+    </div>
+
+    <section id="output">
+      <p>Current Price:</p>
+      <h2 id="price">-</h2>
+      <p id="status" class="error"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
